@@ -1,0 +1,9 @@
+H1 {
+    color:blue;
+    font-size: 200%;
+    font-family: 'Times New Roman', Times, serif;
+    text-align: center;
+}
+P {
+    padding-left: 20px;
+}
